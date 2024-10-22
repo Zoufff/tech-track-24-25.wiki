@@ -8,4 +8,6 @@ Verder ben ik mijn onderwerp gaan onderzoeken en de geschikte dataset proberen t
 
 ## Dinsdag
 
-Vandaag ben ik verder gaan kijken naar een geschikte dynamische json dataset voor mijn onderwerp.
+Vandaag ben ik verder gaan kijken naar een geschikte dynamische json dataset voor mijn onderwerp. Ik heb een geschikte dynamische json dataset gevonden. 
+
+api: https://apps.who.int/gho/athena/api/GHO/WHOSIS_000002.json?profile=simple
