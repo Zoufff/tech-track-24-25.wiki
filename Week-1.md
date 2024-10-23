@@ -42,22 +42,15 @@ Zelstudie. Ik heb geoefend met javascript en de opdrachten van deze week probere
 
 Tijdens deze les ben bezig geweest met het oefenen met export en import in javascript. Ik heb opdrachten gemaakt.
 
-Ik heb nagedacht over welke onderwerp ik wil gaan gebruiken voor dit vak. Ik heb gekozen voor Wereldwijde kindersterftecijfers die ik weer kan onderddelen in categorien zoals reden van sterfte en landen. Doelen van mijn visualisatie is het overzicht geven over waar de meeste kindersterfte is op de wereld en wat hiervan de reden is.
+Ik heb nagedacht over welke onderwerp ik wil gaan gebruiken voor dit vak. Ik heb gekozen voor levensverwachting van landen op de wereld en wat de verschillen zijn. Doelen van mijn visualisatie is het overzicht geven over waar de meeste de hoogste levensverwachting is op de wereld en wat hiervan de reden is.
 
-Ik denk dat ik 2 datavisualisatie ga gebruiken.
 
-1 datavisualisatie van wereldkaart waar je de sterftes kunt zien en ook kun je zien waar de meeste sterftecijfers zijn. deze is interavtief en er kan gehoverd worden om annotaties te kunnen lezen.
-
-1 datavisualisatie van de factoren van sterfte in de wereld. Overzicht maken van wat de reden van de sterftecijfers zijn. 
-
-ik ben vervolgens opzoek gegaan naar geschikte API'S
+Ik ben opzoek gegaan naar geschikte API'S
 
 voorbereiding voor de volgende les: 
 
 • Ga opzoek naar een goede dataset
 Ik heb een geschikte dataset gevonden op de site van World Heath Organisation (WHO)
-
-https://www.who.int/news-room/fact-sheets/detail/levels-and-trends-in-child-under-5-mortality-in-2020
 
 https://www.who.int/data/gho/info/athena-api
 
@@ -66,12 +59,12 @@ https://www.who.int/data/gho/info/athena-api-examples
 
 • Waarom deze dataset? Waarom dit onderwerp?
 
-Ik heb voor dit onderwerp gekozen omdat ik denk dat ik hierover een goed en mooi storytelling kan van maken. Daarnaast weet ik niet zo veel over het onderwerp en ik er meer over wil weten, want helaas is het nogsteeds iets van deze tijd, maar hoe komt dat en welke landen lijdt er het meeste onder?
+Ik heb voor dit onderwerp gekozen omdat ik denk dat ik hierover een goed en mooi storytelling kan van maken. Daarnaast weet ik niet zo veel over het onderwerp en ik er meer over wil weten, want er zijn grote verschillen in levensverwachting tussen verschillende landen, maar hoe komt dat en welke landen hebben de laagste en hoogste levensverwachting?
 
 
 • Wat is je onderzoeksvraag bij de dataset?
 
-Hoe hebben de kindersterftecijfers zich ontwikkeld in verschillende landen van de wereld tussen 1990 en 2023, en welke factoren lijken samen te hangen met de hoogste en laagste sterftecijfers?
+Hoe verschillen levensverwachtingen tussen landen wereldwijd?
 
 • Hoe is de documentatie van de API?
 
