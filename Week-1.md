@@ -68,7 +68,9 @@ Hoe verschillen levensverwachtingen tussen landen wereldwijd?
 
 • Hoe is de documentatie van de API?
 
-dit is de API: http://apps.who.int/gho/athena/api/GHO/WHOSIS_000005.json
+dit is de API: http://apps.who.int/gho/athena/api/GHO/WHOSIS_000005.json](https://apps.who.int/gho/athena/api/GHO/WHOSIS_000002.json?
+
+JSON dataset
 
 • Is de dataset dynamisch en up-to-date?
 
