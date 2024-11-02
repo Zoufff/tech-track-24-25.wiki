@@ -20,3 +20,7 @@ Ik heb vervolgens de data gekopieerd en geplakt in svc. Ik ben gaan kijken welke
 Ik ben gaan oefenen met de stof van vorige week en deze week en ik ben alvast gaan kijken hoe ik kan werken met de dataset die ik heb gevonden.
 
 Verder heb ik mijn concept gemaakt met info over hoe ik mijn site/datavisualisatie wil gaan vormgeven en welke onderwerp ik heb gekozen. Hieruit volg een go of een no go van de docenten. 
+
+## Vrijdag
+
+Vandaag heb ik kennis gemaakt met frameworks en bundlers. Ik heb ook start gemaakt met svelte en al een paar componenten gemaakt. Voor mij is dit nog allemaal nieuw en ik begrijp niet alles goed. Ik ga hiermee oefenen in de herfst vakantie en wellicht alvast een begin maken aan mijn project. 
