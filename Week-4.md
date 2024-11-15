@@ -13,3 +13,15 @@ Deze api haalt alle data van alle landen in het meest recente jaar waarover data
 https://ghoapi.azureedge.net/api/WHOSIS_000001?$filter=TimeDim eq ${latestYear}
 
 Met datafetching moet ik dus de data verkijgen van alle landen in het meest recente jaar.
+
+## Dinsdag
+
+Vandaag was ik helaas ziek. Docent de les voor mijn opgenomen. dat was heel fijn
+
+## Woensdag en donderdag
+
+Ik ben bezig geweest met mijn code te verbeteren.
+
+## Vrijdag
+
+
