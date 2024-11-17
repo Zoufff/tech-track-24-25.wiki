@@ -20,8 +20,14 @@ Vandaag was ik helaas ziek. Docent de les voor mijn opgenomen. dat was heel fijn
 
 ## Woensdag en donderdag
 
-Ik ben bezig geweest met mijn code te verbeteren.
+Ik ben bezig geweest met mijn code. Deze 2 dagen heb ik een goede start gemaakt in svelte. Ik kwam verschillende problemen tegen:
+
+Ik had voor mij zelf in codepen een blueprint gemaakt van code voor mijn barchart. Nadat ik dit had ingevoegd in svelte kreeg ik veel errors. Dit kwam blijkbaar doordat ik D3 niet had geinstalleerd in mijn project. Dankzij chatGPT heb ik dit kunnen installeren en de errors verdwenen en mijn gemaakte datavisualisatie verscheen eindelijk in beeld. Het zag er echter wel allemaal verkeerd uit. Nadat ik met de code had gespeeld, zag mijn bar chart er goed uit.
+
+Nu zit ik met nog een probleem, iets wat ik moeilijk vind. Ik heb nu wel een bar chart, maar deze bar chat heb ik niet gemaakt met det data api die ik had gevonden. ik heb gewoon een enkele regels data ingevoegd in mijn bar chart. Ik moet nog data fetchen, maar dit begrijp k gewoon niet. ik heb echt geen idee hoe ik mijn api moet linken met svelte en daaruit data uit kunnen halen.... Omdat ik dit lastig vind en ik nog veel onderzoek moet gaan doen, ga ik voor dit onderwerp een technische onderzoek doen dat ik ga documenteren. Als dit is gelukt, dan is mijn project al bijna af!
 
 ## Vrijdag
+
+les gekregen over verschillende onderwerpen. We hebben het kort gehad over data fetchen, maar dit was te kort en het ging te snel op het te begrijpen. Ik zal een technische onderzoek naar dit onderwerp doen. 
 
 
