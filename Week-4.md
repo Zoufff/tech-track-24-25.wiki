@@ -29,6 +29,6 @@ Nu zit ik met nog een probleem, iets wat ik moeilijk vind. Ik heb nu wel een bar
 
 ## Vrijdag
 
-les gekregen over verschillende onderwerpen. We hebben het kort gehad over data fetchen, maar dit was te kort en het ging te snel op het te begrijpen. Ik zal een technische onderzoek naar dit onderwerp doen. 
+les gekregen over verschillende onderwerpen. We hebben het kort gehad over data fetchen, maar dit was te kort en het ging te snel om het te begrijpen. Ik zal een technische onderzoek naar dit onderwerp doen. 
 
 
