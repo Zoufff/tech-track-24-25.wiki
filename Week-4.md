@@ -2,7 +2,11 @@
 
 ## Maandag
 
-Vandaag ben ik verder gaan werken aan mijn project. Ik ben begonnen met het maken van een soort blueprint van mijn datavisualisatie. Verder had ik een probleem mijn api. Het werkte niet meer. Ik moest dus opzoek naar een nieuwe api. Ik heb er een gevonden, maar deze api bevat ook info van jaren terug. Ik moest dus iets zien te vinden zodat de api dynamisch is en ook zo dynamisch gebruikt kan worden. 
+Vandaag ben ik verder gaan werken aan mijn project. Ik ben begonnen met het maken van een soort blueprint van mijn datavisualisatie. Ik heb deze tutorial gebruikt: https://observablehq.com/@d3/lets-make-a-bar-chart/3
+
+Er werd goed uitlgelegd met voorbeeldcode hoe je bars maakt van data. 
+
+Verder had ik een probleem mijn api. Het werkte niet meer. Ik moest dus opzoek naar een nieuwe api. Ik heb er een gevonden, maar deze api bevat ook info van jaren terug. Ik moest dus iets zien te vinden zodat de api dynamisch is en ook zo dynamisch gebruikt kan worden. 
 
 oplossing:
 
