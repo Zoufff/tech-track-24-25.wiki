@@ -13,3 +13,7 @@ Om gebruik te kunnen maken van Vercel moet ik mijn svelte code uploaden naar git
 <img width="1153" alt="Scherm­afbeelding 2024-11-23 om 23 19 49" src="https://github.com/user-attachments/assets/ef7ceece-f93a-4315-8479-2b82499a53e4">
 
 Ik ondervind problemen bij het inloggen om als het ware mijn project te linken met mijn github url. Ik probeer de komende dagen hieraan te werken...
+
+## Zondag
+
+Vandaag heb ik geprobeerd om mijn code te commiten op github. Vrijdag had ik dit ook geprobeerd, maar dat lukte niet.
