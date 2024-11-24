@@ -16,4 +16,6 @@ Ik ondervind problemen bij het inloggen om als het ware mijn project te linken m
 
 ## Zondag
 
-Vandaag heb ik geprobeerd om mijn code te commiten op github. Vrijdag had ik dit ook geprobeerd, maar dat lukte niet.
+Vandaag heb ik geprobeerd om mijn code te commiten op github. Vrijdag had ik dit ook geprobeerd, maar dat lukte niet. het is eindelijk gelukt! 
+<img width="858" alt="Scherm­afbeelding 2024-11-24 om 13 56 05" src="https://github.com/user-attachments/assets/533b7722-9c39-4950-adcf-c8f54aabc888">
+Volgendmij lag het aan het feit dat ik al mappen en een README.md had staan op mijn github repository. Ik had voor elke week een mapje gemaakt en alle opdrachten erin gedaan die ik per week heb gemaakt. ChatGPT gaf aan enkele dingen te proberen en een van de ideeen waarmee het kwam om deze tekst in de terminal in te voeren 'git push origin main --force'. Dat lukte wel, eindelijk was het commiten gelukt, maar al mijn mapjes zijn verdwenen op mijn github die ik eerder erop had staan. Op de een of andere manier zijn ze terechtgekomen in mijn projectmap (svc). Maar dat is niet heel erg, want ik heb nog een wiki waarin ook mijn werk bijhoud. Het belangrijkste is, is dat het commiten was gelukt!
