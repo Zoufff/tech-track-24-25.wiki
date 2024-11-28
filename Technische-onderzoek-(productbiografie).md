@@ -1,4 +1,4 @@
-# Technisch Onderzoek: Oplossen van CORS probleem bij het gebruik van de Fetch API
+# Technisch Onderzoek: Oplossen van CORS probleem bij het gebruik van de fetch API
 
 Het probleem dat ik tegenkwam was een CORS (Cross-Origin Resource Sharing) fout bij het gebruiken van de Fetch API om data op te halen van de externe API https://ghoapi.azureedge.net. De foutmelding die ik in de console zag, was:
 
