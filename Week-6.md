@@ -22,4 +22,16 @@ zo ziet mijn site er nu uit. Ik wil de Landcodes vervangen met volledige namen v
  Met hulp chat gpt heb ik een variable "countryNames" aangemaakt met daarin de volledige namen van de afkortingen. In de return heb ik aangeven dat de landcode vervangen moet worden met een volledige naam:
 <img width="463" alt="Scherm­afbeelding 2024-11-28 om 15 09 03" src="https://github.com/user-attachments/assets/a9a39051-726b-4fad-a63c-b5386d519729">
 
-
+Verder is het eindelijk gelukt om mijn site te deployen op Vercel. Ik moest deze code toevoegen aan mijn priject: 
+//import adapter from'@sveltejs/adapter-vercel';
+ 
+/** @type {import('@sveltejs/kit').Config} */
+const config = {
+    kit: {
+        adapter: adapter({
+            runtime: 'nodejs20.x',
+        })
+    }
+};
+ 
+export default config;
