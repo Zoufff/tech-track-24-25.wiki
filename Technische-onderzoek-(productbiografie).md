@@ -32,15 +32,13 @@ Dus het gebruik van een plugin zoals CORS Block is geen geschikte oplossing voor
 
 ### Gebruik van een proxy server
 
-Na wat meer onderzoek op het internet 
-
 Na wat meer onderzoek op het internet over CORS-problemen, ontdekte ik dat de oplossing van het gebruik van een proxy server is. Dit leek een veelbelovende manier om de beperkingen van CORS te omzeilen, die mijn verzoeken naar externe API’s blokkeerde. Ik begreep dat een proxy server fungeert als tussenpersoon tussen mijn frontend en de externe API, waardoor ik geen directe verbinding hoefde te maken met een andere oorsprong, wat vaak de oorzaak is van CORS-beperkingen.
 
-Wat ik leerde, is dat de browser geen CORS-beperkingen uitvoert wanneer het verzoek via mijn eigen server gaat, omdat de server zich op hetzelfde domein bevindt als mijn website. Dit betekent dat de API niet hoeft na te denken over het sturen van CORS-headers naar de frontend. De proxy haalt de data van de API op en stuurt deze terug naar mijn website, zonder dat de browser het verzoek blokkeert.
+Wat ik leerde, is dat de browser geen CORS-beperkingen heeft wanneer het verzoek via mijn eigen server gaat, omdat de server hetzelfde domein gebruikt als mijn website. Hierdoor hoeft de API geen CORS-headers naar de frontend te sturen. De proxy haalt de data op van de API en stuurt deze door naar mijn website, zonder dat de browser het verzoek blokkeert.
 
 Om te testen of dit werkte, besloot ik mijn eigen proxy server op te zetten met Node.js en Express. 
 
-Stappen om een Proxyserver toe te voegen:
+Stappen die ik nam om een Proxyserver toe te voegen:
 
 1. Installeren van de benodigde Node.js pakketten
 
@@ -158,6 +156,25 @@ const countryNames = {
   }
 }
 ```
+3. Starten van mijn server en mijn website
+
+Na het schrijven van de code moest ik de server starten door het volgende commando uit te voeren in de terminal:
+
+```
+node proxy.js
+```
+Ik heb vervolgens gechecket of de server werkt en de uitkomst wat posistief!:
+
+<img width="1680" alt="Scherm­afbeelding 2024-11-28 om 19 18 09" src="https://github.com/user-attachments/assets/9e212663-7da9-4921-8ad2-2640d4b96df8">
+
+Mijn server was actief, maar ik moest ook met behulp van npm run dev mijn website starten.... en jaaaa eindelijk werkte het!!!!
+
+<img width="1680" alt="Scherm­afbeelding 2024-11-28 om 19 16 43" src="https://github.com/user-attachments/assets/9c922126-7e8b-4f76-a660-582fa9521403">
+
+Ook op mijn deployed website was het CORS probleem verholpen!
+
+<img width="1680" alt="Scherm­afbeelding 2024-11-28 om 19 20 51" src="https://github.com/user-attachments/assets/b10cdd99-f542-4ff3-81e1-9a959401be72">
+
 
 ## Conclusie
 
@@ -166,6 +183,8 @@ Het maken van een proxy server was een leerzame ervaring waarbij ik van verschil
 Ik ben nu beter uitgerust om soortgelijke projecten in de toekomst aan te pakken en weet welke uitdagingen ik kan tegenkomen bij het opzetten van een proxy server.
 
 
-
-
+bronnen:
+https://medium.com/@dtkatz/3-ways-to-fix-the-cors-error-and-how-access-control-allow-origin-works-d97d55946d9
+https://stackoverflow.com/questions/20351637/how-to-create-a-simple-http-proxy-in-node-js
+https://stackoverflow.com/questions/69417788/vite-https-on-localhost
 
