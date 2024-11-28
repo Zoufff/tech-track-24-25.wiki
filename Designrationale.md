@@ -18,8 +18,6 @@ In eerste instantie gebruikte ik een browser-plugin om de CORS-beperkingen te om
 ### Opzet van de proxy server:
 - Ik zette een **Node.js** server op met **Express** en gebruikte **axios** om de externe API aan te roepen. De server stuurt de data door naar de frontend, waardoor de CORS-beperkingen niet van toepassing zijn.
 
-## 3. Verwijzing naar de Product Bio voor de resultaten
-
 Het opzetten van de proxy server zorgde ervoor dat de data op zowel localhost als de live versie op Vercel correct geladen werd. Dit biedt een praktische oplossing voor CORS-problemen die vaak voorkomen bij het werken met externe APIs.
 
 ## 4. Conclusie
