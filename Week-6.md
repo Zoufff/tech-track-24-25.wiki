@@ -17,7 +17,9 @@ Vandaag ben ik bezig geweest met...
 nogsteeds het probleem cor acces denied. schijnt dat op vercel het ook niet werkt.
 deployen op vercel werkt.
 
-landcodes namen aangepast naar volledige namen. Met hulp chat gpt heb ik een variable "countryNames" aangemaakt met daarin de volledige namen van de afkortingen. In de return heb ik aangeven dat de landcode vervangen moet worden met een volledige naam:
+zo ziet mijn site er nu uit. Ik wil de Landcodes vervangen met volledige namen van de landen.
+<img width="1680" alt="Scherm­afbeelding 2024-11-27 om 18 55 58" src="https://github.com/user-attachments/assets/c30c03a0-57f4-46b0-a57e-5649c6260558">
+ Met hulp chat gpt heb ik een variable "countryNames" aangemaakt met daarin de volledige namen van de afkortingen. In de return heb ik aangeven dat de landcode vervangen moet worden met een volledige naam:
 <img width="463" alt="Scherm­afbeelding 2024-11-28 om 15 09 03" src="https://github.com/user-attachments/assets/a9a39051-726b-4fad-a63c-b5386d519729">
 
 Zo ziet het ruit op de website:
