@@ -23,7 +23,7 @@ zo ziet mijn site er nu uit. Ik wil de Landcodes vervangen met volledige namen v
 <img width="463" alt="Scherm­afbeelding 2024-11-28 om 15 09 03" src="https://github.com/user-attachments/assets/a9a39051-726b-4fad-a63c-b5386d519729">
 
 Verder is het eindelijk gelukt om mijn site te deployen op Vercel. Ik moest deze code toevoegen aan mijn priject: 
-//import adapter from'@sveltejs/adapter-vercel';
+```import adapter from'@sveltejs/adapter-vercel';
  
 /** @type {import('@sveltejs/kit').Config} */
 const config = {
