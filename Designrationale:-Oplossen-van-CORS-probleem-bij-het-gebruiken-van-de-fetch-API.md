@@ -1,4 +1,4 @@
-# Designrationale: Oplossen van CORS Probleem bij het Gebruiken van de Fetch API
+# Designrationale
 
 ## 1. Onderzoeksvraag
 
