@@ -178,7 +178,9 @@ Ook op mijn deployed website was het CORS probleem verholpen!
 
 ## Conclusie
 
-Het maken van een proxy server was een leerzame ervaring waarbij ik van verschillende technische obstakels veel heb geleerd, zoals CORS-beperkingen. Door deze server te gebruiken, kon ik gegevens ophalen van een externe API zonder dat ik direct toegang nodig had tot het domein, wat nuttig is voor mijn project. Dit proces bracht me dichter bij het begrijpen van de communicatie tussen een front-end en back-end, en hoe je een proxy server kunt gebruiken om deze communicatie soepel te laten verlopen.
+De oplossing die ik heb geïmplementeerd, maakt gebruik van een proxy server om CORS-problemen te omzeilen. Het resultaat van deze benadering was dat de website op zowel de lokale omgeving als de live omgeving correct werkte zonder CORS-gerelateerde fouten. 
+
+Door een server te gebruiken, kon ik gegevens ophalen van een externe API zonder dat ik direct toegang nodig had tot het domein, wat nuttig is voor mijn project. Dit proces bracht me dichter bij het begrijpen van de communicatie tussen een front-end en back-end, en hoe je een proxy server kunt gebruiken om deze communicatie soepel te laten verlopen.
 
 Ik ben nu beter uitgerust om soortgelijke projecten in de toekomst aan te pakken en weet welke uitdagingen ik kan tegenkomen bij het opzetten van een proxy server.
 
